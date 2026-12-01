@@ -32,7 +32,7 @@ for k, v in enumerate(time):
     print()
 print('-' * 60)
 while True:
-    busca = int(input('Mostar dados de qual jogador? (999 para parar) '))
+    busca = int(input('Mostar dado de qual jogador? (999 para parar) '))
     if busca == 999:
         break
     if busca >= len(time):
